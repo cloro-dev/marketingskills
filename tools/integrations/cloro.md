@@ -75,7 +75,7 @@ Authorization: Bearer $CLORO_API_KEY
 
 The `result` has `organicResults` (`position`, `title`, `link`, `displayedLink`, `snippet`, `page`), `peopleAlsoAsk`, `relatedSearches`, `ads` when present, and `aioverview` (`text`, `sources`, `citationPills`) when Google shows one for that query. Without `include.aioverview` the AI Overview is not returned.
 
-A result `link` can be empty or a `google.com/goto` URL. Skip those results, or resolve the `redirectLink` with `POST /v1/monitor/google/goto` (`{ "url": "<redirectLink>" }`, 1 credit).
+A result `link` can be empty or a `google.com/goto` URL. Skip those results, or resolve the `redirectLink` with `POST /v1/monitor/google/goto` (`{ "url": "<redirectLink>" }`, 0 credits).
 
 ### Bing results with the AI Overview
 
